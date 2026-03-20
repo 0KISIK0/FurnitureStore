@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', 'Arial', sans-serif;
+}
+
+input,
+button,
+a {
+    font-family: 'Montserrat', 'Arial', sans-serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+.center {
+   padding-left: calc(50% - 600px);
+
+  padding-right: calc(50% - 600px);
+}
+
+.header {
+    background-image: url(./images/Rectangle\ 15.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 735px;
+    padding-top: 16px;
+    color: #FFFFFF;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: auto;
+    width: auto;
+}
+
+.header__nav {
+    display: flex;
+    width: 170px;
+    height: 20px;
+    gap: 32px;
+    opacity: 1;
+}
+
+.another_button {
+    color: #FFFFFF;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 400;
+    position: relative;
+
+}
+
+
+.another_button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    background-color: #FFFFFF;
+}
+
+.another_button:hover::after {
+    width: 100%;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+
+}
+
+.hero__container {
+    max-height: 140px;
+}
+
+.h1_header {
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: 600;
+    max-width: 792px;
+    margin-top: 64px;
+    margin-bottom: 16px;
+    opacity: 1;
+    font-family: Montserrat;
+    font-style: SemiBold;
+    line-height: 70px;
+    letter-spacing: 0%;
+}
+
+.h2_header {
+    color: #FFFFFF;
+    font-weight: 400;
+    margin-bottom: 16px;
+    font-family: Montserrat;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.a_header {
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    position: relative;
+    font-family: Montserrat;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+
+}
+
+
+.name {
+    color: #000000;
+    max-width: 1200px;
+    opacity: 1;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #050505;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 12px;
+    margin-bottom: 58px;
+}
+
+.title {
+    color: #888888;
+    opacity: 1;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+
+.catalog {
+    background-color: #ffffff;
+    position: relative;
+    display: flex;
+    margin: 50px auto;
+    margin-bottom: 32px;
+    max-width: 1200px;
+    width: 100%;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    /* flex-direction: column; */
+    list-style: none;
+    gap: 31px;
+}
+
+.gallery__item {
+    max-width: 379px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.h2_catalog {
+    color: #000000;
+    font-size: 48px;
+    font-weight: 600;
+    margin-top: 50px;
+    margin-bottom: 32px;
+    position: relative;
+    display: flex;
+    margin: 50px auto;
+    max-width: 1200px;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 31px;
+    opacity: 1;
+    font-family: Montserrat;
+    font-style: SemiBold;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+
+.footer {
+    background-color: #f9f9f9;
+    color: black;
+    padding: 30px 0;
+}
+
+.footer__container {
+    font-size: 29px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 207px;
+    ;
+}
+
+.footer__text {
+    font-size: 29px;
+}
